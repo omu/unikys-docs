@@ -90,10 +90,10 @@ Kalite Sorumlusu'nun oluşturduğu birim riskleri önce birimin Süreç Yönetic
 1. Riskin sayfasını açın (**Risklerim** veya **Riskler** listesinde **Göster**).
 2. **Risk'i Onayla** butonuna tıklayın.
 3. **Risk'i Onaylıyor Musunuz?** alanından **Evet** veya **Hayır** seçin ve **Değerlendirme** alanını doldurun.
-4. Admin ayrıca **Süreç Kartında Görünsün Mü?** alanını seçer.
+4. Admin ayrıca **Süreç Planında Görünsün Mü?** alanını seçer.
 5. **Oluştur** butonuna tıklayın.
 
-Admin, onaylanmış bir riskin süreç kartında görünürlüğünü **Onayı Düzenle** butonuyla değiştirebilir.
+Admin, onaylanmış bir riskin süreç planında görünürlüğünü **Onayı Düzenle** butonuyla değiştirebilir.
 
 ## Riskten DİF oluşturma {#riskten-dif-olusturma}
 

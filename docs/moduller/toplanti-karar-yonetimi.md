@@ -13,7 +13,7 @@ Bu modülde birim toplantıları gündemleriyle kaydedilir, alınan kararlar ve 
 !!! tip "İşlem sırası"
     Toplantı oluşturmadan önce Admin tarafından toplantı türleri ve stratejik plan tanımlanmış olmalıdır. Gündem
     maddesindeki **İlgili YÖKAK ölçütü** listesi için durumu **Aktif** bir iç değerlendirme, **İlgili süreç** listesi
-    için o yılın süreç kartları tanımlı olmalıdır.
+    için o yılın süreç planları tanımlı olmalıdır.
 
 ## Toplantı Türleri {#toplanti-turleri}
 

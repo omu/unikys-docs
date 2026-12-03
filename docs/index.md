@@ -16,7 +16,7 @@ Modüller sol menüdeki sırayla listelenmiştir.
 | Modül | Bu modülde yapılanlar |
 |-------|-----------------------|
 | [Veri ve Göstergeler](moduller/veri-gostergeler.md) | Gösterge etiketleri, kurumsal veriler ve göstergeler; birim veri ve hedef girişi ile onayı |
-| [Süreç Yönetimi](moduller/surec-yonetimi.md) | Süreç kartları, süreçlerim, görev tanımları |
+| [Süreç Yönetimi](moduller/surec-yonetimi.md) | Süreç planları, süreçlerim, görev tanımları |
 | [Risk ve Fırsat Yönetimi](moduller/risk-ve-firsat-yonetimi.md) | Risk seviyeleri, riskler, fırsatlar, hususlar ve ilgili taraflar |
 | [Geri Bildirimler](moduller/geri-bildirimler.md) | Geri bildirim oluşturma, yanıtlama ve takip |
 | [İç Değerlendirme](moduller/ic-degerlendirme.md) | Birim iç değerlendirme (BİDR) ve kurum iç değerlendirme (KİDR) |

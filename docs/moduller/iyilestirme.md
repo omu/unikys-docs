@@ -39,7 +39,7 @@ Tanımlanan uygunsuzluklar düzeltme formundaki **Uygunsuzluk** listesinde çık
 **Düzeltme Yap** butonu şu ekranlarda bulunur:
 
 - **Geri Bildirimler**: geri bildirimin detay sayfası ([Geri Bildirimler](geri-bildirimler.md))
-- **Süreç Kartları**: süreç kartındaki faaliyet ([Süreç Yönetimi](surec-yonetimi.md))
+- **Süreç Planları**: süreç planındaki faaliyet ([Süreç Yönetimi](surec-yonetimi.md))
 - **İç Tetkik Raporları**: iç tetkik bulgusunun sayfası ([İç Tetkik](ic-tetkik.md))
 
 Adımlar:
@@ -66,7 +66,7 @@ tüm düzeltmeleri **İyileştirme Yönetimi** > **Düzeltmeler** menüsünde g�
 |---|---|
 | Geri bildirimin detay sayfası | [Geri Bildirimler](geri-bildirimler.md) |
 | **Risklerim** listesi ve risk detay sayfası | [Risk ve Fırsat Yönetimi](risk-ve-firsat-yonetimi.md) |
-| Süreç kartındaki faaliyet | [Süreç Yönetimi](surec-yonetimi.md) |
+| Süreç planındaki faaliyet | [Süreç Yönetimi](surec-yonetimi.md) |
 | **Yıllık Eylem Planı** | [Eylem Planı](eylem-plani.md) |
 | Yönetim görevinin adımı | [Yönetim Görevleri](#yonetim-gorevleri) |
 | İç tetkik bulgusunun sayfası | [İç Tetkik](ic-tetkik.md) |

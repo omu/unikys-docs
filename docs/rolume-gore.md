@@ -4,7 +4,7 @@ Bu sayfa, rolünüze göre sol menüde hangi menüleri göreceğinizi ve kılavu
 gösterir. Birden fazla rolünüz varsa her rolün bölümüne bakın. Rol adları ve atama yerleri için bkz.
 [Roller ve Yetkiler](roller.md).
 
-Herkesin gördüğü menüler (**Anasayfa**, **Süreç Kartları**, **Görev Tanımları**, **Geri Bildirim Oluştur**,
+Herkesin gördüğü menüler (**Anasayfa**, **Süreç Planları**, **Görev Tanımları**, **Geri Bildirim Oluştur**,
 **Geri Bildirim Durumunu Sorgula**, **Dokümanlar**) aşağıdaki listelerde tekrar edilmez. Rolü olan kullanıcılar ayrıca
 **Eylem Planı** > **Yıllık Eylem Planı** menüsünü, Paydaş İletişim Görevlisi dışındaki roller **Raporlar** menüsünü görür (Komisyon Üyesi yalnızca KİDR giriş dönemi
 süresince).
@@ -63,7 +63,7 @@ belirlenir.
   - DİF, düzeltme ve yönetim görevleri ([İyileştirme Yönetimi](moduller/iyilestirme.md))
   - yıllık eylem planından DİF ([Eylem Planı](moduller/eylem-plani.md))
   - toplantı ve kararlar ([Toplantı Karar Yönetimi](moduller/toplanti-karar-yonetimi.md))
-  - doküman talebi oluşturma ve onaylama ([Doküman Yönetimi](moduller/dokuman-yonetimi.md))
+  - doküman talebi oluşturma ve onaylama, sık kullanılan dokümanlar ([Doküman Yönetimi](moduller/dokuman-yonetimi.md))
 
 ## Kalite Sorumlusu
 
@@ -77,19 +77,23 @@ belirlenir.
   - DİF ve düzeltme ([İyileştirme Yönetimi](moduller/iyilestirme.md))
   - yıllık eylem planından DİF ([Eylem Planı](moduller/eylem-plani.md))
   - toplantı ve kararlar ([Toplantı Karar Yönetimi](moduller/toplanti-karar-yonetimi.md))
-  - doküman talebi oluşturma ([Doküman Yönetimi](moduller/dokuman-yonetimi.md))
+  - doküman talebi oluşturma, sık kullanılan dokümanlar ([Doküman Yönetimi](moduller/dokuman-yonetimi.md))
 
 ## Veri Giriş Yetkilisi
 
-- *Rolünüze özel menüler:* **Veri ve Hedef Girişi** > **Kurumsal Veri Girişi**, **Hedef Girişi**.
+- *Rolünüze özel menüler:* **Veri ve Hedef Girişi** > **Kurumsal Veri Girişi**, **Hedef Girişi**;
+  **Doküman Yönetimi** > **Sık Kullanılan Dokümanlar**.
 - *Yapacağınız işler:* kurumsal veri ve hedef girişi, kanıt yükleme, onaya gönderme
-  ([Veri ve Göstergeler](moduller/veri-gostergeler.md)).
+  ([Veri ve Göstergeler](moduller/veri-gostergeler.md)); biriminizin sık kullanılan dokümanları
+  ([Doküman Yönetimi](moduller/dokuman-yonetimi.md#sik-kullanilan-dokumanlar)).
 
 ## Rapor Yetkilisi
 
-- *Rolünüze özel menüler:* **Birim** > **Birimim**, **Birim Dokümanları**.
+- *Rolünüze özel menüler:* **Birim** > **Birimim**, **Birim Dokümanları**; **Doküman Yönetimi** >
+  **Sık Kullanılan Dokümanlar**.
 - *Yapacağınız işler:* personel listesi ve birim dokümanları ([Birim](moduller/birim.md)); birim raporları
-  ([Raporlar](moduller/raporlar.md)).
+  ([Raporlar](moduller/raporlar.md)); biriminizin sık kullanılan dokümanları
+  ([Doküman Yönetimi](moduller/dokuman-yonetimi.md#sik-kullanilan-dokumanlar)).
 
 ## Paydaş İletişim Görevlisi
 
@@ -137,6 +141,7 @@ belirlenir.
 ## Rolü olmayan kullanıcı
 
 - *Göreceğiniz menüler:* herkesin gördüğü menüler ve **İç Tetkik** > **İç Tetkikçi Başvurusu Yap**. Bir birimin
-  personel listesine eklendiyseniz **Birim** > **Birim Dokümanları** menüsünü de görürsünüz.
+  personel listesine eklendiyseniz **Birim** > **Birim Dokümanları** ve **Doküman Yönetimi** >
+  **Sık Kullanılan Dokümanlar** menülerini de görürsünüz.
 - *Yapacağınız işler:* geri bildirim gönderme ([Geri Bildirimler](moduller/geri-bildirimler.md)); iç tetkikçi
   başvurusu ([İç Tetkik](moduller/ic-tetkik.md)).

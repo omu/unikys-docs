@@ -211,7 +211,7 @@ Yeni yıl aktif edildikten sonra yıllık tanımlar ilgili ekranlardaki kopyalam
 
 | Ekran | Buton |
 |-------|-------|
-| **Süreç Yönetimi** > **Süreç Kartları** | **Eksik Süreçleri Önceki Yıldan Kopyala** |
+| **Süreç Yönetimi** > **Süreç Planları** | **Eksik Süreçleri Önceki Yıldan Kopyala** |
 | **Risk ve Fırsat Yönetimi** > **Risk Seviyeleri** | **Eksik Risk Seviyelerini Önceki Yıldan Kopyala** |
 | **Risk ve Fırsat Yönetimi** > **Fırsatlar** | **Eksik Fırsatları Önceki Yıldan Kopyala** |
 | **Geri Bildirimler** > **Geri Bildirim Konuları** | **Eksik Konuları Önceki Yıldan Kopyala** |

@@ -8,7 +8,7 @@ Yönetim Sistemi'dir.
 | Modül | Kapsam |
 |-------|--------|
 | Veri ve Göstergeler | Gösterge etiketleri, kurumsal veriler, kurumsal göstergeler; birim veri ve hedef girişi ile onayı |
-| Süreç Yönetimi | Süreç kartları (alan, süreç, faaliyet), görev tanımları |
+| Süreç Yönetimi | Süreç planları (alan, süreç, faaliyet), görev tanımları |
 | Risk ve Fırsat Yönetimi | Risk seviyeleri, riskler, fırsatlar, hususlar, ilgili taraflar |
 | Geri Bildirimler | Paydaş geri bildirimleri ve takibi |
 | İç Değerlendirme | Birim İç Değerlendirme Raporu (BİDR) ve Kurum İç Değerlendirme Raporu (KİDR) |

@@ -12,7 +12,7 @@ Sol menüde yalnızca rolünüzün erişebildiği menüler görünür. Menüler 
 | **Veri ve Göstergeler** | **Gösterge Etiketleri**, **Veri Kütüphanesi**, **Kurumsal Göstergeler**, **Veri ve Hedef Yönetimi** |
 | **Veri ve Hedef Girişi** | **Kurumsal Veri Girişi**, **Hedef Girişi**, **Üst Hedef Girişi** |
 | **Veri ve Hedef Onayı** | **Veri Onayı Talepleri**, **Hedef Onayı Talepleri** |
-| **Süreç Yönetimi** | **Süreç Kartları**, **Süreçlerim**, **Görev Tanımları** |
+| **Süreç Yönetimi** | **Süreç Planları**, **Süreçlerim**, **Görev Tanımları** |
 | **Risk ve Fırsat Yönetimi** | **Risk Seviyeleri**, **Fırsatlar**, **Riskler**, **Risk Aktiviteleri**, **Risk Güncelleme Formları**, **Hususlar**, **İlgili Taraflar**, **Risklerim**, **Pasif Riskler**, **Fırsatlarım** |
 | **Geri Bildirimler** | **Geri Bildirim Konuları**, **Geri Bildirimler**, **Geri Bildirim Oluştur**, **Geri Bildirim Durumunu Sorgula** |
 | **İç Değerlendirme** | **İç Değerlendirmeler**, **Birim İç Değerlendirme**, **Kurum İç Değerlendirme**, **Gözlem** |
@@ -21,7 +21,7 @@ Sol menüde yalnızca rolünüzün erişebildiği menüler görünür. Menüler 
 | **Eylem Planı** | **Eylem Planları**, **Eylem Alanları**, **Yıllık Eylem Planı** |
 | **İç Kontrol** | **İç Kontrol Faaliyetleri (İKF)**, **İç Kontrol Yönetimi**, **İdare Kamu İç Kontrol Standartlarına Uyum Eylem Planı**, **Birim İç Kontrol Standartlarına Uyum Eylem Planı** |
 | **Toplantı Karar Yönetimi** | **Toplantılar**, **Karar Listesi**, **Toplantı Türleri**, **Stratejik Plan Tanımlama** |
-| **Doküman Yönetimi** | **Doküman Talepleri**, **Dokümanlar** |
+| **Doküman Yönetimi** | **Doküman Talepleri**, **Dokümanlar**, **Sık Kullanılan Dokümanlar** |
 | **Duyurular** | — |
 | **Raporlar** | — |
 | **Birim** | **Birimim**, **Birim Dokümanları** |
@@ -60,6 +60,7 @@ Giriş yaptıktan sonra açılan **Anasayfa** şu bölümlerden oluşur:
 | **Grafikler** | Geri bildirim ve DİF grafikleri. Sorumlu olduğunuz birim varsa **Üniversite geneli** / **Birimlerim** seçimi de görünür. |
 | **Duyurular** | Genel duyurular (duyuru varsa görünür) |
 | **Biriminize Özel Duyurular** | Biriminize yapılan duyurular (duyuru varsa görünür) |
+| **Birimimin Sık Kullanılan Dokümanları** | Birimlerinizin sık kullanılan dokümanlarından ilk beşi ve **Tümünü Göster** butonu (kayıt varsa görünür) |
 | **En Çok İndirilen Dokümanlar** | En çok indirilen dokümanlar (kayıt varsa görünür) |
 | **Son Aktivitelerim** | Sistemde son yaptığınız işlemler |
 | Takvim | Herkese açık takvimlerdeki etkinlikler |
